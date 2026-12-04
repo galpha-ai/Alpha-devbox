@@ -1,0 +1,14 @@
+N=3 k=1: formula 20.000000   ACUE exact 20.000000   rel.diff 1.8e-16   CUE MC 20.0322 (rel.err ~1e-02)
+N=3 k=2: formula 175.000000   ACUE exact 175.000000   rel.diff 1.9e-15
+N=4 k=1: formula 50.000000   ACUE exact 50.000000   rel.diff 1.8e-15   CUE MC 49.9859 (rel.err ~1e-02)
+N=4 k=2: formula 980.000000   ACUE exact 980.000000   rel.diff 1.2e-16
+N=5 k=1: formula 105.000000   ACUE exact 105.000000   rel.diff 8.1e-16   CUE MC 104.7823 (rel.err ~1e-02)
+N=5 k=2: formula 4116.000000   ACUE exact 4116.000000   rel.diff 5.7e-15
+N=6 k=1: formula 196.000000   ACUE exact 196.000000   rel.diff 3.5e-15   CUE MC 195.7308 (rel.err ~1e-02)
+N=6 k=2: formula 14112.000000   ACUE exact 14112.000000   rel.diff 8.2e-15
+N=7 k=1: formula 336.000000   ACUE exact 336.000000   rel.diff 2.7e-15   CUE MC 336.8140 (rel.err ~1e-02)
+N=7 k=2: formula 41580.000000   ACUE exact 41580.000000   rel.diff 1.2e-15
+N=8 k=1: formula 540.000000   ACUE exact 540.000000   rel.diff 4.8e-15   CUE MC 540.6289 (rel.err ~1e-02)
+N=8 k=2: formula 108900.000000   ACUE exact 108900.000000   rel.diff 1.5e-14
+N=9 k=1: formula 825.000000   ACUE exact 825.000000   rel.diff 5.4e-14   CUE MC 824.4962 (rel.err ~1e-02)
+N=9 k=2: formula 259545.000000   ACUE exact 259545.000000   rel.diff 2.0e-14
