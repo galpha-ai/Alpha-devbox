@@ -57,3 +57,21 @@ Status vocabulary: PROVED (here or in this repository, with proof), PUBLISHED (s
 ## E. Gate summary
 
 G0 exact definitions: **PASSED** (A1–A5; A6 shows the single-frequency form is wrong). G1 exact kernel: **PENDING** (W2). G2 period representation: **FAIL by default** (C3). G3 untwisting: **FAIL without an exact identity** (B6, B7). G4 analytic gain: **not reached**. G5 theorem: candidates = T1 (AH ⇒ Bragg, exact), T2 (protected discrete moments), the reformulation "AH-exclusion ⟺ Selberg minus one logarithm at √x" (conditional on the W2 kernel), and the no-go for positivity methods (A11).
+
+## F. Addendum (4 December 2026)
+
+| # | Arrow | Status | Evidence |
+|---|---|---|---|
+| A10′ | positive discrete moments Σ\|Λ'(λ_n)\|^{2k}, k ≥ 1, are AH-blind; the negative moment k = −1 is not ((N+1)/(2N) vs 1) | PROVED (finite model) | T2, T8; `ph_duality_check.log` |
+| A11′ | positivity methods are the wrong tool for the Bragg route only; lower-bound routes L and M exist | CORRECTION of A11 | `ARITHMETIC_VOLUME_AND_AH.md` §5 |
+| A13 | ACUE is invariant under complement; Λ_C Λ_{C^c} = z^{2N} − 1 | PROVED | T5 |
+| A14 | E_ACUE\|Λ(z)\|^{2k} = E_CUE\|Λ(z)\|^{2k} for all z, k ≤ N (box theorem); all moment-type statistics are AH-blind | PROVED (finite model) | T6 |
+| A15 | half-lattice support ⟹ h_j = 0 for N < j mod 2N < 2N (Möbius form factor vanishes on 1 < α < 2), stable under slow phase drift | PROVED (exact lattice); NUMERICAL (drift) | T7; `mobius_formfactor_modulated.log` |
+| B8 | AH + RH ⟹ Var[ψ(x+h) − ψ(x)] ~ h log(x/h²) for h = x^θ, θ < 1/2; ≍ h log²x at h ≍ √x | HEURISTIC (T1 + Goldston–Montgomery correspondence); proof to be written | note §4.4 |
+| B9 | AH + RH ⟹ Var[M(x+h) − M(x)] = o(h) for h = x^θ, θ < 1/2 | HEURISTIC (finite model exact) | note §4.3–4.4 |
+| B10 | Var_μ ≥ c·h for some θ < 1/2 and some c > 0 ⟹ ¬AH | CONDITIONAL on B9 | note §5, route M |
+| B11 | sieve model of Λ of level R gives Var ≥ h log(R/h); beating AH needs R > x/h | HEURISTIC | note §5, route L |
+| C9 | F_q[t]: short-interval variance of Λ = family form factor at α = n/N > 1; → N as q → ∞ | PUBLISHED | Keating–Rudnick; Katz |
+| C10 | F_q[t], q = 2, 3, 5, 7 fixed: plateau, no fold-back, no Bragg value; Möbius variance = diagonal | EXACTLY COMPUTED | `ffield_variance.log` |
+| C11 | F_q[t], q large fixed: Var_μ/H = 1 − 1/q + o(1) for h + 1 < (β/p)n, so the half-lattice analogue fails on 1 < α < 1/(1 − β/p) | COROLLARY SKETCHED from Sawin–Shusterman Prop. 4.3; to be verified | note §6 |
+| C1′ | Alpöge–Claude proof | MACHINE-CHECKED PER THIRD-PARTY REPORTS; not compiled here | `SOURCE_AUDIT.md` §7 |
