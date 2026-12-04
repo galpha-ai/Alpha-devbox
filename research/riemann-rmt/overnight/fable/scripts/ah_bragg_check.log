@@ -1,0 +1,17 @@
+bump delta = 0.1, int phi = 0.12069, A (Bessel-zero amplitude) = 0.19137
+--- (a)-(d) regression tests, N = 4000 ---
+   clock                        band mass   1.0000   single-mode F_N(2)    4000.00   (N = 4000)
+   random half-lattice          band mass   1.0606   single-mode F_N(2)    4000.00   (N = 4000)
+   modulated nu=    3 (nu/N=0.001)      band mass   1.0604   single-mode F_N(2)       0.06   max gap deviation from (1/2)Z 0.0049
+   modulated nu=   10 (nu/N=0.003)      band mass   1.0586   single-mode F_N(2)       0.27   max gap deviation from (1/2)Z 0.0163
+   modulated nu=   30 (nu/N=0.007)      band mass   1.0440   single-mode F_N(2)       0.02   max gap deviation from (1/2)Z 0.0463
+   modulated nu=  100 (nu/N=0.025)      band mass   0.8539   single-mode F_N(2)       0.60   max gap deviation from (1/2)Z 0.1324
+   modulated nu=  400 (nu/N=0.100)      band mass   0.0571   single-mode F_N(2)       0.85   max gap deviation from (1/2)Z 0.2495
+   modulated nu= 1200 (nu/N=0.300)      band mass   0.0591   single-mode F_N(2)       0.43   max gap deviation from (1/2)Z 0.2495
+   CUE sample N=200                 band mass   0.1486   single-mode F_N(2)       1.13
+   CUE sample N=200                 band mass   0.1044   single-mode F_N(2)       0.11
+--- exact ACUE(N) check of 2-periodicity and of the band formula ---
+   N=5: max_m |E|p_(2N+m)|^2 - E|p_m|^2| = 9.6e-14;  E|p_2N|^2/N^2 = 1.000000;  E B_N = 1.000000  vs 1 + sum phi E|p_m|^2/N^2 = 1.000000;  continuum 1 + int phi|a-2| = 1.004037
+   N=6: max_m |E|p_(2N+m)|^2 - E|p_m|^2| = 6.4e-14;  E|p_2N|^2/N^2 = 1.000000;  E B_N = 1.000000  vs 1 + sum phi E|p_m|^2/N^2 = 1.000000;  continuum 1 + int phi|a-2| = 1.004037
+   N=7: max_m |E|p_(2N+m)|^2 - E|p_m|^2| = 1.8e-13;  E|p_2N|^2/N^2 = 1.000000;  E B_N = 1.000000  vs 1 + sum phi E|p_m|^2/N^2 = 1.000000;  continuum 1 + int phi|a-2| = 1.004037
+   N=8: max_m |E|p_(2N+m)|^2 - E|p_m|^2| = 7.8e-14;  E|p_2N|^2/N^2 = 1.000000;  E B_N = 1.000000  vs 1 + sum phi E|p_m|^2/N^2 = 1.000000;  continuum 1 + int phi|a-2| = 1.004037
