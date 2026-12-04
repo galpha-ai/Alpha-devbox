@@ -1,0 +1,55 @@
+N=4: 70 configurations
+  (a) max |Delta(C)|^2/|Delta(C^c)|^2 - 1 = 1.8e-15
+  (b) max |Lambda_C Lambda_Cc - (z^2N - 1)| = 9.4e-16
+  (c) |z|=1.00: rel.diff ACUE vs CUE of E|Lambda(z)|^(2k):  k=1: 3.6e-16   k=2: 3.9e-15   k=3: 7.3e-15   k=4: 4.9e-15   k=5: 5.2e-02
+  (c) |z|=0.80: rel.diff ACUE vs CUE of E|Lambda(z)|^(2k):  k=1: 3.6e-16   k=2: 3.9e-15   k=3: 4.5e-15   k=4: 9.4e-15   k=5: 3.8e-02
+  (c) |z|=1.25: rel.diff ACUE vs CUE of E|Lambda(z)|^(2k):  k=1: 4.8e-16   k=2: 1.2e-15   k=3: 2.8e-15   k=4: 8.1e-15   k=5: 5.2e-03
+  (d) max over ALL configurations and gap indices j (N < j mod 2N < 2N) of |h_j| = 2.2e-14;  max |E|h_j|^2 - 1| over band indices = 6.7e-16
+  (e) d=0.25: E_ACUE|Lambda(z)|^-2 = 3.44564548  formula 3.44564548;  angle-averaged ACUE/CUE ratio 0.7352  (N->inf: 0.6225)
+  (e) d=1.0: E_ACUE|Lambda(z)|^-2 = 0.36354618  formula 0.36354618;  angle-averaged ACUE/CUE ratio 0.9350  (N->inf: 0.8808)
+  (f) E_ACUE sum_n |Lambda'(l_n)|^-2 = 0.6250000000   (N+1)/(2N) = 0.6250000000   [CUE: exactly 1]
+  (g) max |P(pattern) - P(complement pattern)| (widths 3-5) = 5.6e-17;  connected 3-point of sites 0,1,2 = 6.1e-19
+N=5: 252 configurations
+  (a) max |Delta(C)|^2/|Delta(C^c)|^2 - 1 = 2.9e-15
+  (b) max |Lambda_C Lambda_Cc - (z^2N - 1)| = 1.1e-15
+  (c) |z|=1.00: rel.diff ACUE vs CUE of E|Lambda(z)|^(2k):  k=1: 7.4e-16   k=2: 9.0e-15   k=4: 1.4e-14   k=5: 7.2e-14   k=6: 2.7e-02
+  (c) |z|=0.80: rel.diff ACUE vs CUE of E|Lambda(z)|^(2k):  k=1: 1.5e-15   k=2: 8.1e-15   k=4: 2.4e-14   k=5: 3.0e-14   k=6: 2.2e-04
+  (c) |z|=1.25: rel.diff ACUE vs CUE of E|Lambda(z)|^(2k):  k=1: 7.4e-16   k=2: 1.7e-15   k=4: 2.0e-14   k=5: 4.0e-14   k=6: 2.6e-02
+  (d) max over ALL configurations and gap indices j (N < j mod 2N < 2N) of |h_j| = 1.7e-13;  max |E|h_j|^2 - 1| over band indices = 6.7e-16
+  (e) d=0.25: E_ACUE|Lambda(z)|^-2 = 2.98796785  formula 2.98796785;  angle-averaged ACUE/CUE ratio 0.7138  (N->inf: 0.6225)
+  (e) d=1.0: E_ACUE|Lambda(z)|^-2 = 0.40229126  formula 0.40229126;  angle-averaged ACUE/CUE ratio 0.9262  (N->inf: 0.8808)
+  (f) E_ACUE sum_n |Lambda'(l_n)|^-2 = 0.6000000000   (N+1)/(2N) = 0.6000000000   [CUE: exactly 1]
+  (g) max |P(pattern) - P(complement pattern)| (widths 3-5) = 6.9e-17;  connected 3-point of sites 0,1,2 = 5.0e-18
+N=6: 924 configurations
+  (a) max |Delta(C)|^2/|Delta(C^c)|^2 - 1 = 1.2e-14
+  (b) max |Lambda_C Lambda_Cc - (z^2N - 1)| = 3.5e-15
+  (c) |z|=1.00: rel.diff ACUE vs CUE of E|Lambda(z)|^(2k):  k=1: 8.9e-16   k=2: 1.4e-14   k=5: 1.8e-13   k=6: 6.0e-13   k=7: 4.8e-03
+  (c) |z|=0.80: rel.diff ACUE vs CUE of E|Lambda(z)|^(2k):  k=1: 8.4e-16   k=2: 1.3e-14   k=5: 4.8e-14   k=6: 1.4e-13   k=7: 1.3e-02
+  (c) |z|=1.25: rel.diff ACUE vs CUE of E|Lambda(z)|^(2k):  k=1: 9.2e-16   k=2: 2.4e-15   k=5: 1.0e-13   k=6: 1.8e-13   k=7: 9.5e-03
+  (d) max over ALL configurations and gap indices j (N < j mod 2N < 2N) of |h_j| = 7.4e-13;  max |E|h_j|^2 - 1| over band indices = 2.7e-15
+  (e) d=0.25: E_ACUE|Lambda(z)|^-2 = 2.67559620  formula 2.67559620;  angle-averaged ACUE/CUE ratio 0.6992  (N->inf: 0.6225)
+  (e) d=1.0: E_ACUE|Lambda(z)|^-2 = 0.43430130  formula 0.43430130;  angle-averaged ACUE/CUE ratio 0.9199  (N->inf: 0.8808)
+  (f) E_ACUE sum_n |Lambda'(l_n)|^-2 = 0.5833333333   (N+1)/(2N) = 0.5833333333   [CUE: exactly 1]
+  (g) max |P(pattern) - P(complement pattern)| (widths 3-5) = 3.6e-16;  connected 3-point of sites 0,1,2 = -7.0e-17
+N=7: 3432 configurations
+  (a) max |Delta(C)|^2/|Delta(C^c)|^2 - 1 = 1.2e-14
+  (b) max |Lambda_C Lambda_Cc - (z^2N - 1)| = 2.5e-15
+  (c) |z|=1.00: rel.diff ACUE vs CUE of E|Lambda(z)|^(2k):  k=1: 1.9e-15   k=2: 2.3e-14   k=6: 1.9e-12   k=7: 2.1e-12   k=8: 4.8e-03
+  (c) |z|=0.80: rel.diff ACUE vs CUE of E|Lambda(z)|^(2k):  k=1: 1.6e-15   k=2: 1.9e-14   k=6: 6.9e-13   k=7: 7.3e-13   k=8: 8.5e-03
+  (c) |z|=1.25: rel.diff ACUE vs CUE of E|Lambda(z)|^(2k):  k=1: 1.4e-15   k=2: 6.5e-15   k=6: 3.5e-13   k=7: 2.1e-12   k=8: 4.6e-03
+  (d) max over ALL configurations and gap indices j (N < j mod 2N < 2N) of |h_j| = 6.5e-12;  max |E|h_j|^2 - 1| over band indices = 3.9e-15
+  (e) d=0.25: E_ACUE|Lambda(z)|^-2 = 2.46984451  formula 2.46984451;  angle-averaged ACUE/CUE ratio 0.6886  (N->inf: 0.6225)
+  (e) d=1.0: E_ACUE|Lambda(z)|^-2 = 0.46188553  formula 0.46188553;  angle-averaged ACUE/CUE ratio 0.9151  (N->inf: 0.8808)
+  (f) E_ACUE sum_n |Lambda'(l_n)|^-2 = 0.5714285714   (N+1)/(2N) = 0.5714285714   [CUE: exactly 1]
+  (g) max |P(pattern) - P(complement pattern)| (widths 3-5) = 1.1e-16;  connected 3-point of sites 0,1,2 = -5.3e-18
+N=8: 12870 configurations
+  (a) max |Delta(C)|^2/|Delta(C^c)|^2 - 1 = 9.5e-15
+  (b) max |Lambda_C Lambda_Cc - (z^2N - 1)| = 2.1e-15
+  (c) |z|=1.00: rel.diff ACUE vs CUE of E|Lambda(z)|^(2k):  k=1: 2.6e-15   k=2: 3.1e-14   k=7: 4.8e-12   k=8: 1.3e-11   k=9: 5.9e-03
+  (c) |z|=0.80: rel.diff ACUE vs CUE of E|Lambda(z)|^(2k):  k=1: 2.4e-15   k=2: 3.0e-14   k=7: 2.0e-12   k=8: 8.4e-12   k=9: 1.6e-03
+  (c) |z|=1.25: rel.diff ACUE vs CUE of E|Lambda(z)|^(2k):  k=1: 5.9e-16   k=2: 9.5e-15   k=7: 7.2e-12   k=8: 3.1e-12   k=9: 5.0e-03
+  (d) max over ALL configurations and gap indices j (N < j mod 2N < 2N) of |h_j| = 3.2e-11;  max |E|h_j|^2 - 1| over band indices = 1.8e-14
+  (e) d=0.25: E_ACUE|Lambda(z)|^-2 = 2.34433072  formula 2.34433072;  angle-averaged ACUE/CUE ratio 0.6806  (N->inf: 0.6225)
+  (e) d=1.0: E_ACUE|Lambda(z)|^-2 = 0.48738077  formula 0.48738077;  angle-averaged ACUE/CUE ratio 0.9113  (N->inf: 0.8808)
+  (f) E_ACUE sum_n |Lambda'(l_n)|^-2 = 0.5625000000   (N+1)/(2N) = 0.5625000000   [CUE: exactly 1]
+  (g) max |P(pattern) - P(complement pattern)| (widths 3-5) = 3.1e-16;  connected 3-point of sites 0,1,2 = -5.0e-17
