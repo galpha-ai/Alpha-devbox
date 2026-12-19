@@ -33,6 +33,10 @@ only analogies that are themselves mathematical dictionaries (integers and polyn
 metaphor may follow the exact statement as a gloss; it never replaces it, and a coined phrase is never used as if it
 were a standard term.
 
+Formulas (same day, second piece of feedback): Bill could not read plain-text formulas in code blocks ("什么对号 x
+理解不了" was the Unicode square-root sign). Write every formula in LaTeX, inline `$...$` and display `$$...$$`,
+and define each symbol where it first appears. Code blocks are for code and logs only.
+
 ## Standing facts worth not re-deriving
 
 - AH (Lagarias–Rodgers Conj. 2.2) in physics terms: zeros = free fermions on a half-filled lattice. Bragg peak of the
