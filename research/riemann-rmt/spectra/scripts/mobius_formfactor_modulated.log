@@ -1,0 +1,10 @@
+N = 500; band averages of |h_j|^2 (B1: band, B2: 'gap' 1<alpha<2, B3: next band)
+   exact half-lattice                 B1 6.278e-03  B2/B1 2.90e-26  B3/B1 1.000
+   modulated, nu=  1 (gap dev 0.0036)   B1 8.618e-03  B2/B1 5.54e-26  B3/B1 1.001
+   modulated, nu=  3 (gap dev 0.0108)   B1 9.306e-03  B2/B1 6.32e-26  B3/B1 1.002
+   modulated, nu= 10 (gap dev 0.0360)   B1 8.321e-03  B2/B1 1.06e-13  B3/B1 1.034
+   modulated, nu= 30 (gap dev 0.1067)   B1 8.623e-03  B2/B1 5.61e-03  B3/B1 1.097
+   modulated, nu=100 (gap dev 0.2250)   B1 8.627e-03  B2/B1 4.27e-01  B3/B1 0.744
+   CUE sample                         B1 2.098e-01  B2/B1 7.83e-01  B3/B1 0.788
+   CUE sample                         B1 5.343e-01  B2/B1 1.02e+00  B3/B1 0.942
+   CUE sample                         B1 1.373e-01  B2/B1 7.42e-01  B3/B1 0.565

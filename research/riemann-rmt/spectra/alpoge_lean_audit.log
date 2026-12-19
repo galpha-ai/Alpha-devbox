@@ -1,0 +1,164 @@
+3fc97784b71ddd44ff8aa0a177e99622a1c61b13cfa843a0989ee4a7a0cfeb8d  remark.pdf
+86974b1c242ca7b6748f3299df4fc64ee0f6e06c776ac964fb64888101a3de77  lean.tar.gz.part01
+1c2a2477354a9dfa97ff1ce54861e96ed885bd456fffbaaabc2028314a229c42  lean.tar.gz.part02
+1465a23b1b579a881e24e5ffaf7c4c3727af28ea24741f1ec80e1d67947530a3  lean.tar.gz.part03
+3929e327eecb4e2c5c7cae30e104e6a4a52fa6b82d28325bcda8e9da1c86893b  lean.tar.gz.part04
+f25d7e80f7c4ad6d674aa18b323ca760f848857c8755501c149317c38a66c75d  lean.tar.gz.part05
+a8c651a68327811b37dce3cca8eda5e0b2102fa227c0d395cbb7553e4dd69939  lean.tar.gz.part06
+65c7e502a9b236a0f68d9e0aa6e089d4c09b9fc7a0960a149384063ccbe5e869  lean.tar.gz.part07
+71b027ad6e4179c3a50ce72921e3fec0a2dd751ec7472ac2c644ad145a50ec7e  lean.tar.gz.part08
+47718977ebaa8613f1647e93134479780db9320c5fa911463fd312a6257b796f  lean.tar.gz.part09
+1d85ece78e0779cec26b0cce29c6462d9f90180e56d78120b152df101715240b  lean.tar.gz.part10
+cf83a159d1a9540012229c376562587dd966da10cd657cbcef53acfd03232448  lean.tar.gz.part11
+1aa5415bd2db83b2689afeeb946419303b3c4f599ae790ad74d38465f768b502  lean.tar.gz.part12
+2de4edbce8ebdbfd0b94bc89bab518c7294209f408ec5b14a7be9e4832d9da81  lean.tar.gz.part13
+53f8ea43a9b5dcab97b84a52f3ac2848711c844a5420a4c56418093bacb3c6f6  lean.tar.gz.part14
+gzip OK
+entries: 175190
+1.4G	.
+=== lean-toolchain ===
+leanprover/lean4:v4.33.1
+=== lakefile.toml ===
+name = "tree"
+srcDir = "src"
+defaultTargets = ["BuildAid", "CompanionTheory", "Development", "Formalism", "GroundTheory", "GroundTheoryFields", "Lemmata", "PositivityTheory", "ReciprocityTheory", "Supplements", "Main"]
+moreLeanArgs = ["--tstack=400000"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+pp.unicode.fun = true
+maxHeartbeats = 4000000
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+
+[[lean_lib]]
+name = "BuildAid"
+globs = ["BuildAid.+"]
+
+[[lean_lib]]
+name = "CompanionTheory"
+globs = ["CompanionTheory.+"]
+
+[[lean_lib]]
+name = "Development"
+globs = ["Development.+"]
+
+[[lean_lib]]
+name = "Formalism"
+globs = ["Formalism.+"]
+
+[[lean_lib]]
+name = "GroundTheory"
+globs = ["GroundTheory.ArithmeticGeometry.+", "GroundTheory.AutomorphicForms.+", "GroundTheory.Brauer.+", "GroundTheory.FunctionField.+", "GroundTheory.HeightsAndTheta.+", "GroundTheory.IdeleRoots.+", "GroundTheory.PAdicHodge.+", "GroundTheory.PowerSubgroups.+", "GroundTheory.ProfiniteCohomology.+", "GroundTheory.TateCohomology.+"]
+
+[[lean_lib]]
+name = "GroundTheoryFields"
+globs = ["GroundTheory.LocalFields.+", "GroundTheory.GlobalFields.+"]
+leanOptions = {synthInstance.maxHeartbeats = 400000}
+
+[[lean_lib]]
+name = "Lemmata"
+globs = ["Lemmata.+"]
+
+[[lean_lib]]
+name = "PositivityTheory"
+globs = ["PositivityTheory.+"]
+
+[[lean_lib]]
+name = "ReciprocityTheory"
+globs = ["ReciprocityTheory.+"]
+
+[[lean_lib]]
+name = "Supplements"
+globs = ["Supplements.+"]
+
+[[lean_lib]]
+name = "Main"
+roots = ["Statements", "Main"]
+=== mathlib rev ===
+[('mathlib', '0df444a360eaa60ab8c11dca51a86af692955474')]
+=== Statements.lean ===
+import Mathlib
+
+def RiemannZetaZerosOnLine : Prop :=
+  ∀ s : ℂ, riemannZeta s = 0 → (¬∃ n : ℕ, s = -2 * ((n : ℂ) + 1)) → s ≠ 1 → s.re = 1 / 2
+
+def DirichletLNonvanishingRightOfHalf : Prop :=
+  ∀ (N : ℕ) [NeZero N] (χ : DirichletCharacter ℂ N) (s : ℂ),
+    1 / 2 < s.re → (χ ≠ 1 ∨ s ≠ 1) → DirichletCharacter.LFunction χ s ≠ 0
+
+def DirichletLZerosOnLine : Prop :=
+  ∀ (N : ℕ) [NeZero N] (χ : DirichletCharacter ℂ N) (s : ℂ),
+    0 < s.re → s.re < 1 → DirichletCharacter.LFunction χ s = 0 → s.re = 1 / 2
+
+def PrimitiveDirichletLZerosOnLine : Prop :=
+  ∀ (N : ℕ) [NeZero N] (χ : DirichletCharacter ℂ N), χ.IsPrimitive →
+    ∀ s : ℂ, 0 < s.re → s.re < 1 → DirichletCharacter.LFunction χ s = 0 → s.re = 1 / 2
+=== Main.lean ===
+import Statements
+import Supplements.Kernels.MainTheoremsAll
+
+theorem riemannHypothesis : RiemannHypothesis := rhOfAll
+
+theorem riemannZeta_eq_zero_re : RiemannZetaZerosOnLine := rhOfAll
+
+theorem LFunction_ne_zero_of_half_lt_re : DirichletLNonvanishingRightOfHalf := allChi
+
+theorem LFunction_eq_zero_re : DirichletLZerosOnLine := claimAll.2.1
+
+theorem LFunction_eq_zero_re_of_isPrimitive : PrimitiveDirichletLZerosOnLine := critAll
+=== Supplements/Kernels/MainTheorems.lean ===
+import Formalism.GammaFactorNonvanishing.CritLine
+import Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip
+import Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion
+
+open Complex DirichletCharacter
+
+theorem allChi : UpperTheory.EveryCharacter := UpperTheory.FinalTheorems.everyCharacter
+
+theorem rhOfAll : RiemannHypothesis := Formalism.VW.rh_of_every allChi
+
+theorem critAll (N : ℕ) [NeZero N] (χ : DirichletCharacter ℂ N) (hχ : χ.IsPrimitive) (s : ℂ)
+    (h0 : 0 < s.re) (h1 : s.re < 1) (hz : LFunction χ s = 0) : s.re = 1 / 2 :=
+  Formalism.VW.critLine allChi N χ hχ s h0 h1 hz
+
+theorem claimAll : Claim.HalfPlane ∧ Claim.Strip ∧ Claim.Zeta :=
+  ⟨allChi, Claim.strip allChi, Claim.zeta allChi⟩
+=== static scans (files / matches) ===
+\bsorry\b                  files:       0  matches:         0
+\badmit\b                  files:       0  matches:         0
+sorryAx                    files:       0  matches:         0
+\baxiom\b                  files:       0  matches:         0
+\bopaque\b                 files:       0  matches:         0
+\bunsafe\b                 files:       0  matches:         0
+native_decide              files:       0  matches:         0
+ofReduceBool               files:       0  matches:         0
+implemented_by             files:       0  matches:         0
+@\[extern                  files:       0  matches:         0
+skipKernelTC               files:       0  matches:         0
+addDeclWithoutChecking     files:       0  matches:         0
+axiomDecl                  files:       0  matches:         0
+\baddDecl\b                files:       1  matches:         2
+\bpartial\s+def\b          files:       2  matches:         2
+set_option                 files:   75197  matches:     88139
+\belab\b                   files:       3  matches:         4
+run_cmd                    files:       5  matches:         5
+run_tac                    files:      16  matches:        32
+=== shadowing check (root-level redefinitions of Mathlib zeta names) ===
+./Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/SmallHeightLogDeriv.lean:17:lemma riemannZeta₁_ne_zero_of_one_le_re {s : ℂ} (hs : 1 ≤ s.re) : riemannZeta₁ s ≠ 0 := by
+=== declaration counts ===
+theorem       784092
+lemma          34663
+def           212817
+structure       8286
+instance        7820
+=== transitive import closure of Main ===
+project files reachable from Main: 175187 lines: 17549402 external: {'Mathlib': 344, 'Lean': 3, 'Batteries': 1}
+=== total ===
+175187
+17374215
